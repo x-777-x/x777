@@ -1,0 +1,187 @@
+#EXTM3U url-tvg="https://epgx.net/epg.xml.gz" x-tvg-url="https://epgx.net/epg.xml.gz"
+#EXTINF:-1 tvg-id="no_epg_mult" tvg-logo="https://epgx.net/img/epgx_logo_tv.png",epgx.net | Телепрограма від epgx.net
+https://demo.unified-streaming.com/k8s/live/scte35.isml/.m3u8
+#EXTINF:-1 tvg-id="1plus1-ukraina" tvg-logo="https://abc.doas.top/picons/1plus1-ukraina.png",1+1 Україна HD
+http://194.213.121.1:4321/udp/228.0.0.212:1234
+#EXTINF:-1 tvg-id="1plus1-int" tvg-logo="https://abc.doas.top/picons/1plus1-int.png",1+1 International HD
+https://dash2.antik.sk/live/test_one_plus_one_int_tizen/playlist.m3u8
+#EXTINF:-1 tvg-id="1plus1" tvg-logo="https://abc.doas.top/picons/1plus1.png",1+1 Марафон HD
+http://194.213.121.1:4321/udp/228.0.0.9:1234
+#EXTINF:-1 tvg-id="2plus2" tvg-logo="https://abc.doas.top/picons/2plus2.png",2+2 HD
+http://194.213.121.1:4321/udp/228.0.3.216:1234
+#EXTINF:-1 tvg-id="stb-ua" tvg-logo="https://abc.doas.top/picons/stb-ua.png",СТБ HD
+http://194.213.121.1:4321/udp/228.0.3.217:1234
+#EXTINF:-1 tvg-id="otse" tvg-logo="https://abc.doas.top/picons/otse.png",Оце ТБ HD
+http://194.213.121.1:4321/udp/228.0.3.218:1234
+#EXTINF:-1 tvg-id="tet-ua" tvg-logo="https://abc.doas.top/picons/tet-ua.png",ТЕТ HD
+http://194.213.121.1:4321/udp/228.0.3.222:1234
+#EXTINF:-1 tvg-id="ictv-ua" tvg-logo="https://abc.doas.top/picons/ictv-ua.png",ICTV HD
+http://194.213.121.1:4321/udp/228.0.3.239:1234
+#EXTINF:-1 tvg-id="ictv-ukraine" tvg-logo="https://abc.doas.top/picons/ictv-ukraine.png",ICTV 2 HD
+http://194.213.121.1:4321/udp/228.0.3.225:1234
+#EXTINF:-1 tvg-id="novy-kanal-ua" tvg-logo="https://abc.doas.top/picons/novy-kanal-ua.png",Новий канал HD
+http://194.213.121.1:4321/udp/228.0.3.238:1234
+#EXTINF:-1 tvg-id="zoom-ua" tvg-logo="https://abc.doas.top/picons/zoom-ua.png",ZOOM
+http://194.213.121.1:4321/udp/228.0.2.249:1234
+#EXTINF:-1 tvg-id="kinowood" tvg-logo="https://abc.doas.top/picons/kinowood.png",Kinowood HD
+http://194.213.121.1:4321/udp/228.0.4.21:1234
+#EXTINF:-1 tvg-id="kinosweet" tvg-logo="https://abc.doas.top/picons/kinosweet.png",Kinosweet HD
+http://194.213.121.1:4321/udp/228.0.1.22:1234
+#EXTINF:-1 tvg-id="nashe-lubimoe-kino-ua" tvg-logo="https://abc.doas.top/picons/nashe-lubimoe-kino-ua.png",Kinogrande HD
+http://194.213.121.1:4321/udp/228.0.1.2:1234
+#EXTINF:-1 tvg-id="kinoliving" tvg-logo="https://abc.doas.top/picons/kinoliving.png",Kinoliving HD
+http://194.213.121.1:4321/udp/228.0.2.206:1234
+#EXTINF:-1 tvg-id="kinokazka" tvg-logo="https://abc.doas.top/picons/kinokazka.png",Kinokazka HD
+http://194.213.121.1:4321/udp/228.0.2.208:1234
+#EXTINF:-1 tvg-id="inter-ua" tvg-logo="https://abc.doas.top/picons/inter-ua.png",ІНТЕР HD
+http://194.213.121.1:4321/udp/228.0.2.243:1234
+#EXTINF:-1 tvg-id="inter-plus-ua" tvg-logo="https://abc.doas.top/picons/inter-plus-ua.png",ІНТЕР+ HD
+https://cdn15.live-tv.cloud/ua_infinitas_tv/inter-abr/playlist.m3u8
+#EXTINF:-1 tvg-id="otv-lv" tvg-logo="https://abc.doas.top/picons/otv-lv.png",OTV HD
+http://88.212.7.14/live/otv/playlist.m3u8
+#EXTINF:-1 tvg-id="bigudi" tvg-logo="https://abc.doas.top/picons/bigudi.png",Бігуді HD
+http://194.213.121.1:4321/udp/228.0.3.232:1234
+#EXTINF:-1 tvg-id="tvoje-kino-xit" tvg-logo="https://abc.doas.top/picons/tvoje-kino-xit.png",Твоє кіно. ХІТ HD
+http://194.213.121.1:4321/udp/228.0.3.173:1234
+#EXTINF:-1 tvg-id="tvoje-kino-action" tvg-logo="https://abc.doas.top/picons/tvoje-kino-action.png",Твоє кіно. Action HD
+http://194.213.121.1:4321/udp/228.0.3.174:1234
+#EXTINF:-1 tvg-id="tvoje-kino-relax" tvg-logo="https://abc.doas.top/picons/tvoje-kino-relax.png",Твоє кіно. Relax HD
+http://194.213.121.1:4321/udp/228.0.3.175:1234
+#EXTINF:-1 tvg-id="m1-ua" tvg-logo="https://abc.doas.top/picons/m1-ua.png",М1 HD
+http://194.213.121.1:4321/udp/228.0.0.14:1234
+#EXTINF:-1 tvg-id="m2-ua" tvg-logo="https://abc.doas.top/picons/m2-ua.png",M2 HD
+http://194.213.121.1:4321/udp/228.0.0.59:1234
+#EXTINF:-1 tvg-id="muzwar" tvg-logo="https://abc.doas.top/picons/muzwar.png",MУЗВАР HD
+https://cdn15.live-tv.cloud/ua_infinitas_tv/muzvar-abr/playlist.m3u8
+#EXTINF:-1 tvg-id="no_epg_music" tvg-logo="https://files.catbox.moe/4xj58w.png",Music Box UA HD
+http://194.213.121.1:4321/udp/228.0.2.96:1234
+#EXTINF:-1 tvg-id="megogo-live" tvg-logo="https://abc.doas.top/picons/megogo-live.png",Megogo Music HD
+http://194.213.121.1:4321/udp/228.0.2.214:1234
+#EXTINF:-1 tvg-id="nashe-music-hd" tvg-logo="https://abc.doas.top/picons/nashe-music-hd.png",#Наше Music HD
+https://cdn15.live-tv.cloud/ua_infinitas_tv/nashemus-abr/playlist.m3u8
+#EXTINF:-1 tvg-id="no_epg_music" tvg-logo="https://i.imgur.com/PAw36qJ.png",Happy Radio HD
+https://tv.mediacp.eu:8081/happyradio/index.m3u8
+#EXTINF:-1 tvg-id="kyiv-ua" tvg-logo="https://abc.doas.top/picons/kyiv-ua.png",Київ 24 HD
+http://194.213.121.1:4321/udp/228.0.0.15:1234
+#EXTINF:-1 tvg-id="epoque" tvg-logo="https://abc.doas.top/picons/epoque.png",СВІТЛО HD
+http://194.213.121.1:4321/udp/228.0.3.214:1234
+#EXTINF:-1 tvg-id="dorama" tvg-logo="https://abc.doas.top/picons/dorama.png",Дорама SD
+http://194.213.121.1:4321/udp/228.0.0.27:1234
+#EXTINF:-1 tvg-id="nastoyaschee-vremia" tvg-logo="https://abc.doas.top/picons/nastoyaschee-vremia.png",Настоящее Время HD
+https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8
+#EXTINF:-1 tvg-id="euronews" tvg-logo="https://abc.doas.top/picons/euronews.png",Euronews HD
+https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8
+#EXTINF:-1 tvg-id="ntn-ua" tvg-logo="https://abc.doas.top/picons/ntn-ua.png",НТН HD
+http://194.213.121.1:4321/udp/228.0.2.244:1234
+#EXTINF:-1 tvg-id="upltv" tvg-logo="https://abc.doas.top/picons/upltv.png",УПЛ ТБ HD
+http://194.213.121.1:4321/udp/228.0.2.219:1234
+#EXTINF:-1 tvg-id="24news-ua" tvg-logo="https://abc.doas.top/picons/24news-ua.png",24 Канал HD
+http://194.213.121.1:4321/udp/228.0.0.33:1234
+#EXTINF:-1 tvg-id="znajem24" tvg-logo="https://abc.doas.top/picons/znajem24.png",Знаєм 24 HD
+http://194.213.121.1:4321/udp/228.0.2.148:1234
+#EXTINF:-1 tvg-id="no_epg_news" tvg-logo="https://cdn.myimgs.org/images/102166/image-zguml.png",Новини Live HD
+http://194.213.121.1:4321/udp/228.3.0.116:1234
+#EXTINF:-1 tvg-id="trace-sport-stars" tvg-logo="https://abc.doas.top/picons/trace-sport-stars.png",Trace Sports Stars HD
+http://194.213.121.1:4321/udp/228.0.0.38:1234
+#EXTINF:-1 tvg-id="megogo-sport" tvg-logo="https://abc.doas.top/picons/megogo-sport.png",Megogo СПОРТ HD
+http://194.213.121.1:4321/udp/228.0.0.19:1234
+#EXTINF:-1 tvg-id="utravel" tvg-logo="https://abc.doas.top/picons/utravel.png",Utravel HD
+http://194.213.121.1:4321/udp/228.0.0.42:1234
+#EXTINF:-1 tvg-id="espreso-tv" tvg-logo="https://abc.doas.top/picons/espreso-tv.png",Еспресо HD
+https://dash3.antik.sk/live/test_espresso/playlist.m3u8
+#EXTINF:-1 tvg-id="divisport" tvg-logo="https://abc.doas.top/picons/divisport.png",DIVISPORT HD
+http://194.213.121.1:4321/udp/228.0.0.63:1234
+#EXTINF:-1 tvg-id="tera-ua" tvg-logo="https://abc.doas.top/picons/tera-ua.png",Тера SD
+http://194.213.121.1:4321/udp/228.0.0.65:1234
+#EXTINF:-1 tvg-id="svarozhichi" tvg-logo="https://abc.doas.top/picons/svarozhichi.png",Сварожичи HD
+http://194.213.121.1:4321/udp/228.0.0.73:1234
+#EXTINF:-1 tvg-id="ua-tv" tvg-logo="https://abc.doas.top/picons/ua-tv.png",FREEДОМ HD
+https://dash2.antik.sk/live/test_uatv/playlist.m3u8
+#EXTINF:-1 tvg-id="my-ukraina" tvg-logo="https://abc.doas.top/picons/my-ukraina.png",Ми - Україна HD
+http://194.213.121.1:4321/udp/228.0.0.82:1234
+#EXTINF:-1 tvg-id="my-ukraina-plus" tvg-logo="https://abc.doas.top/picons/my-ukraina-plus.png",Ми - Україна+ HD
+http://194.213.121.1:4321/udp/228.0.4.158:1234
+#EXTINF:-1 tvg-id="no_epg_cinema" tvg-logo="https://files.catbox.moe/sbudhf.png",Твій Серіал HD
+http://194.213.121.1:4321/udp/228.0.0.86:1234
+#EXTINF:-1 tvg-id="6sotok" tvg-logo="https://abc.doas.top/picons/6sotok.png",6 Соток HD
+http://194.213.121.1:4321/udp/228.0.0.114:1234
+#EXTINF:-1 tvg-id="pro-vsio" tvg-logo="https://abc.doas.top/picons/pro-vsio.png",8 Канал HD
+http://194.213.121.1:4321/udp/228.0.0.138:1234
+#EXTINF:-1 tvg-id="5kanal-ua" tvg-logo="https://abc.doas.top/picons/5kanal-ua.png",5 Канал HD
+http://194.213.121.1:4321/udp/228.0.4.26:1234
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://files.catbox.moe/6ufty6.png",Орбіта SD
+http://ftp.orbita.dn.ua/hls/orbita.m3u8
+#EXTINF:-1 tvg-id="priamyj" tvg-logo="https://abc.doas.top/picons/ua-pershy.png",Перший HD
+http://194.213.121.1:4321/udp/228.0.2.45:1234
+#EXTINF:-1 tvg-id="kultura-ua" tvg-logo="https://abc.doas.top/picons/kultura-ua.png",Суспільне Культура HD
+http://194.213.121.1:4321/udp/228.0.0.141:1234
+#EXTINF:-1 tvg-id="suspilne-sport-ua" tvg-logo="https://abc.doas.top/picons/suspilne-sport-ua.png",Суспільне Спорт HD
+http://194.213.121.1:4321/udp/228.0.4.126:1234
+#EXTINF:-1 tvg-id="cine-plus" tvg-logo="https://abc.doas.top/picons/cine-plus.png",Cine+ HD
+http://194.213.121.1:4321/udp/228.0.0.180:1234
+#EXTINF:-1 tvg-id="cine-plus-ledend" tvg-logo="https://abc.doas.top/picons/cine-plus-ledend.png",Cine+ Legend SD
+http://194.213.121.1:4321/udp/228.0.0.149:1234
+#EXTINF:-1 tvg-id="cine-plus-hit-hd" tvg-logo="https://abc.doas.top/picons/cine-plus-hit-hd.png",Cine+ Hit HD
+http://194.213.121.1:4321/udp/228.0.0.154:1234
+#EXTINF:-1 tvg-id="cine-plus-kids" tvg-logo="https://abc.doas.top/picons/cine-plus-kids.png",Cine+ Kids HD
+http://194.213.121.1:4321/udp/228.0.0.155:1234
+#EXTINF:-1 tvg-id="travel-xp-hd" tvg-logo="https://abc.doas.top/picons/travel-xp-hd.png",travelxp HD
+http://194.213.121.1:4321/udp/228.0.0.150:1234
+#EXTINF:-1 tvg-id="ducktv-plus" tvg-logo="https://abc.doas.top/picons/ducktv-plus.png",Duck TV Plus HD
+http://194.213.121.1:4321/udp/228.0.3.172:1234
+#EXTINF:-1 tvg-id="k1-ua" tvg-logo="https://abc.doas.top/picons/k1-ua.png",К1 HD
+http://194.213.121.1:4321/udp/228.0.2.246:1234
+#EXTINF:-1 tvg-id="k2-ua" tvg-logo="https://abc.doas.top/picons/k2-ua.png",К2 HD
+http://194.213.121.1:4321/udp/228.0.2.247:1234
+#EXTINF:-1 tvg-id="nauka" tvg-logo="https://abc.doas.top/picons/nauka.png",Наука SD
+http://194.213.121.1:4321/udp/228.0.0.174:1234
+#EXTINF:-1 tvg-id="trofey" tvg-logo="https://abc.doas.top/picons/trofey.png",Трофей SD
+http://194.213.121.1:4321/udp/228.0.0.201:1234
+#EXTINF:-1 tvg-id="1auto" tvg-logo="https://abc.doas.top/picons/1auto.png",Перший Автомобільний HD
+http://194.213.121.1:4321/udp/228.0.0.217:1234
+#EXTINF:-1 tvg-id="docubox-hd" tvg-logo="https://abc.doas.top/picons/docubox-hd.png",DocuBox HD
+http://194.213.121.1:4321/udp/228.0.0.226:1234
+#EXTINF:-1 tvg-id="fightbox-hd" tvg-logo="https://abc.doas.top/picons/fightbox-hd.png",FightBox HD
+http://194.213.121.1:4321/udp/228.0.0.229:1234
+#EXTINF:-1 tvg-id="superplus" tvg-logo="https://abc.doas.top/picons/superplus.png",Super+ HD
+http://194.213.121.1:4321/udp/228.0.0.241:1234
+#EXTINF:-1 tvg-id="armia-tv-ua" tvg-logo="https://abc.doas.top/picons/armia-tv-ua.png",Армія ТБ HD
+http://194.213.121.1:4321/udp/228.0.1.23:1234
+#EXTINF:-1 tvg-id="plusplus" tvg-logo="https://abc.doas.top/picons/plusplus.png",ПлюсПлюс HD
+http://194.213.121.1:4321/udp/228.0.3.61:1234
+#EXTINF:-1 tvg-id="gags-network" tvg-logo="https://abc.doas.top/picons/gags-network.png",Gagsnetwork HD
+http://194.213.121.1:4321/udp/228.0.1.24:1234
+#EXTINF:-1 tvg-id="eko-tv" tvg-logo="https://abc.doas.top/picons/eko-tv.png",Eco TV HD
+http://194.213.121.1:4321/udp/228.0.1.60:1234
+#EXTINF:-1 tvg-id="front-ua" tvg-logo="https://abc.doas.top/picons/front-ua.png",Фронт HD
+http://194.213.121.1:4321/udp/228.0.1.210:1234
+#EXTINF:-1 tvg-id="pixel" tvg-logo="https://abc.doas.top/picons/pixel.png",Піксель HD
+http://194.213.121.1:4321/udp/228.0.2.245:1234
+#EXTINF:-1 tvg-id="mega-ua" tvg-logo="https://abc.doas.top/picons/mega-ua.png",Мега HD
+http://194.213.121.1:4321/udp/228.0.2.248:1234
+#EXTINF:-1 tvg-id="dacha" tvg-logo="https://abc.doas.top/picons/dacha.png",Дача HD
+http://194.213.121.1:4321/udp/228.0.2.20:1234
+#EXTINF:-1 tvg-id="unian-tv" tvg-logo="https://abc.doas.top/picons/unian-tv.png",Уніан Серіал HD
+http://194.213.121.1:4321/udp/228.0.3.200:1234
+#EXTINF:-1 tvg-id="enter-film" tvg-logo="https://abc.doas.top/picons/enter-film.png",Enter-фільм HD
+http://194.213.121.1:4321/udp/228.0.2.250:1234
+#EXTINF:-1 tvg-id="36-6-tv" tvg-logo="https://abc.doas.top/picons/36-6-tv.png",36.6 HD
+http://194.213.121.1:4321/udp/228.0.2.78:1234
+#EXTINF:-1 tvg-id="filmua-drama" tvg-logo="https://abc.doas.top/picons/filmua-drama.png",FILMUADrama HD
+http://194.213.121.1:4321/udp/228.0.2.130:1234
+#EXTINF:-1 tvg-id="bolt" tvg-logo="https://abc.doas.top/picons/bolt.png",BOLT HD
+http://194.213.121.1:4321/udp/228.0.2.170:1234
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://kontinent-tv.com.ua/wp-content/uploads/2025/05/viktoryna.png",ВІКТОРИНА HD
+http://194.213.121.1:4321/udp/228.0.2.147:1234
+#EXTINF:-1 tvg-id="no_epg_cinema" tvg-logo="https://files.catbox.moe/z44big.png",НЕВИГАДАНІ ІСТОРІЇ HD
+http://194.213.121.1:4321/udp/228.0.2.150:1234
+#EXTINF:-1 tvg-id="apostrof" tvg-logo="https://abc.doas.top/picons/apostrof.png",Апостроф HD
+http://194.213.121.1:4321/udp/228.0.2.165:1234
+#EXTINF:-1 tvg-id="kus-kus" tvg-logo="https://abc.doas.top/picons/kus-kus.png",Кус-кус HD
+http://194.213.121.1:4321/udp/228.0.2.169:1234
+#EXTINF:-1 tvg-id="one-planet" tvg-logo="https://abc.doas.top/picons/one-planet.png",OnePlanet HD
+http://194.213.121.1:4321/udp/228.0.2.205:1234
+#EXTINF:-1 tvg-id="continent-e" tvg-logo="https://abc.doas.top/picons/continent-e.png",Continent E HD
+http://194.213.121.1:4321/udp/228.0.2.207:1234
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://files.catbox.moe/ff23jz.png",Horse TV HD
+http://194.213.121.1:4321/udp/228.0.5.77:1234
