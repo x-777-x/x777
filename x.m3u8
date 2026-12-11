@@ -1,6 +1,6 @@
 #EXTM3U url-tvg="https://epgx.net/epg.xml.gz" x-tvg-url="https://epgx.net/epg.xml.gz"
 #EXTINF:-1 tvg-id="no_epg_mult" tvg-logo="https://epgx.net/img/epgx_logo_tv.png",epgx.net | Телепрограма від epgx.net
-https://demo.unified-streaming.com/k8s/live/scte35.isml/.m3u8
+http://iptv.prosto.tv:7000/ch325/video.m3u8
 #EXTINF:-1 tvg-id="1plus1-ukraina" tvg-logo="https://abc.doas.top/picons/1plus1-ukraina.png",1+1 Україна HD
 http://194.213.121.1:4321/udp/228.0.0.212:1234
 #EXTINF:-1 tvg-id="1plus1-int" tvg-logo="https://abc.doas.top/picons/1plus1-int.png",1+1 International HD
@@ -21,7 +21,7 @@ http://194.213.121.1:4321/udp/228.0.3.239:1234
 http://194.213.121.1:4321/udp/228.0.3.225:1234
 #EXTINF:-1 tvg-id="novy-kanal-ua" tvg-logo="https://abc.doas.top/picons/novy-kanal-ua.png",Новий канал HD
 http://194.213.121.1:4321/udp/228.0.3.238:1234
-#EXTINF:-1 tvg-id="zoom-ua" tvg-logo="https://abc.doas.top/picons/zoom-ua.png",ZOOM
+#EXTINF:-1 tvg-id="zoom-ua" tvg-logo="https://abc.doas.top/picons/zoom-ua.png",ZOOM HD
 http://194.213.121.1:4321/udp/228.0.2.249:1234
 #EXTINF:-1 tvg-id="kinowood" tvg-logo="https://abc.doas.top/picons/kinowood.png",Kinowood HD
 http://194.213.121.1:4321/udp/228.0.4.21:1234
