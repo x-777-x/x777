@@ -169,7 +169,7 @@ http://194.213.121.1:4321/udp/228.0.2.250:1234
 http://194.213.121.1:4321/udp/228.0.2.78:1234
 #EXTINF:-1 tvg-id="filmua-drama" tvg-logo="https://abc.doas.top/picons/filmua-drama.png",FILMUADrama HD
 http://194.213.121.1:4321/udp/228.0.2.130:1234
-#EXTINF:-1 tvg-id="bolt" tvg-logo="https://abc.doas.top/picons/bolt.png",BOLT HD
+#EXTINF:-1 tvg-id="bolt" tvg-logo="https://admin.hls.tv/cdn/logo/0f1716f8b8a4d8486db871edc6a6fe1e_high.png",BOLT HD
 http://194.213.121.1:4321/udp/228.0.2.170:1234
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://kontinent-tv.com.ua/wp-content/uploads/2025/05/viktoryna.png",ВІКТОРИНА HD
 http://194.213.121.1:4321/udp/228.0.2.147:1234
