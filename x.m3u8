@@ -19,7 +19,7 @@ http://194.213.121.1:4321/udp/228.0.3.222:1234
 http://194.213.121.1:4321/udp/228.0.3.239:1234
 #EXTINF:-1 tvg-id="ictv-ukraine" tvg-logo="https://abc.doas.top/picons/ictv-ukraine.png",ICTV 2 HD
 http://194.213.121.1:4321/udp/228.0.3.225:1234
-#EXTINF:-1 tvg-id="novy-kanal-ua" tvg-logo="https://abc.doas.top/picons/novy-kanal-ua.png",Новий канал HD
+#EXTINF:-1 tvg-id="novy-kanal-ua" tvg-logo="https://admin.hls.tv/cdn/logo/98c0f6dea4d2fbed3e66afce855bd406_high.png",Новий канал HD
 http://194.213.121.1:4321/udp/228.0.3.238:1234
 #EXTINF:-1 tvg-id="zoom-ua" tvg-logo="https://abc.doas.top/picons/zoom-ua.png",ZOOM HD
 http://194.213.121.1:4321/udp/228.0.2.249:1234
