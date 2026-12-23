@@ -63,17 +63,19 @@ https://cdn15.live-tv.cloud/ua_infinitas_tv/nashemus-abr/playlist.m3u8
 https://tv.mediacp.eu:8081/happyradio/index.m3u8
 #EXTINF:-1 tvg-id="kyiv-ua" tvg-logo="https://abc.doas.top/picons/kyiv-ua.png",Київ 24 HD
 http://194.213.121.1:4321/udp/228.0.0.15:1234
+#EXTINF:-1 tvg-id="no_epg_mult" tvg-logo="https://infinitas.live-tv.cloud/db2/images/06b3811e0335870673fc.png",Агугугу HD
+https://cdn15.live-tv.cloud/ua_infinitas_tv/agugugu-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="epoque" tvg-logo="https://abc.doas.top/picons/epoque.png",СВІТЛО HD
 http://194.213.121.1:4321/udp/228.0.3.214:1234
-#EXTINF:-1 tvg-id="dorama" tvg-logo="https://abc.doas.top/picons/dorama.png",Дорама SD
-http://194.213.121.1:4321/udp/228.0.0.27:1234
+#EXTINF:-1 tvg-id="zakon-tv" tvg-logo="https://abc.doas.top/picons/zakon-tv.png",Закон ТБ HD
+https://cdn10.live-tv.cloud/ua_infinitas_tv/tvzakon-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="nastoyaschee-vremia" tvg-logo="https://abc.doas.top/picons/nastoyaschee-vremia.png",Настоящее Время HD
 https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8
 #EXTINF:-1 tvg-id="euronews" tvg-logo="https://abc.doas.top/picons/euronews.png",Euronews HD
 https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8
 #EXTINF:-1 tvg-id="ntn-ua" tvg-logo="https://abc.doas.top/picons/ntn-ua.png",НТН HD
 http://194.213.121.1:4321/udp/228.0.2.244:1234
-#EXTINF:-1 tvg-id="upltv" tvg-logo="https://abc.doas.top/picons/upltv.png",УПЛ ТБ HD
+#EXTINF:-1 tvg-id="upltv" tvg-logo="https://abc.doas.top/picons/upltv.png",UPL.TV HD
 http://194.213.121.1:4321/udp/228.0.2.219:1234
 #EXTINF:-1 tvg-id="24news-ua" tvg-logo="https://abc.doas.top/picons/24news-ua.png",24 Канал HD
 http://194.213.121.1:4321/udp/228.0.0.33:1234
@@ -89,8 +91,12 @@ http://194.213.121.1:4321/udp/228.0.0.19:1234
 http://194.213.121.1:4321/udp/228.0.0.42:1234
 #EXTINF:-1 tvg-id="espreso-tv" tvg-logo="https://abc.doas.top/picons/espreso-tv.png",Еспресо HD
 https://dash3.antik.sk/live/test_espresso/playlist.m3u8
+#EXTINF:-1 tvg-id="fashion-tv" tvg-logo="https://abc.doas.top/picons/fashion-tv.png",Fashion HD
+https://cdn15.live-tv.cloud/ua_infinitas_tv/fashion-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="divisport" tvg-logo="https://abc.doas.top/picons/divisport.png",DIVISPORT HD
 http://194.213.121.1:4321/udp/228.0.0.63:1234
+#EXTINF:-1 tvg-id="cartoon-network" tvg-logo="https://abc.doas.top/picons/cartoon-network.png",Cartoon Network SD
+http://45.132.87.69:8080/cartoon_network/index.m3u8
 #EXTINF:-1 tvg-id="tera-ua" tvg-logo="https://abc.doas.top/picons/tera-ua.png",Тера SD
 http://194.213.121.1:4321/udp/228.0.0.65:1234
 #EXTINF:-1 tvg-id="svarozhichi" tvg-logo="https://abc.doas.top/picons/svarozhichi.png",Сварожичи HD
@@ -135,6 +141,8 @@ http://194.213.121.1:4321/udp/228.0.2.246:1234
 http://194.213.121.1:4321/udp/228.0.2.247:1234
 #EXTINF:-1 tvg-id="nauka" tvg-logo="https://abc.doas.top/picons/nauka.png",Наука SD
 http://194.213.121.1:4321/udp/228.0.0.174:1234
+#EXTINF:-1 tvg-id="no-epg" tvg-logo="https://www.ntktv.ua/bitrix/templates/ntk_copy/images/logo.png",NTK HD
+https://stream.ntktv.ua/s/ntk/ntk.m3u8
 #EXTINF:-1 tvg-id="trofey" tvg-logo="https://abc.doas.top/picons/trofey.png",Трофей SD
 http://194.213.121.1:4321/udp/228.0.0.201:1234
 #EXTINF:-1 tvg-id="1auto" tvg-logo="https://abc.doas.top/picons/1auto.png",Перший Автомобільний HD
@@ -173,6 +181,8 @@ http://194.213.121.1:4321/udp/228.0.2.130:1234
 http://194.213.121.1:4321/udp/228.0.2.170:1234
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://kontinent-tv.com.ua/wp-content/uploads/2025/05/viktoryna.png",ВІКТОРИНА HD
 http://194.213.121.1:4321/udp/228.0.2.147:1234
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://i.imgur.com/O9nQ5po.png",Чернівецький Промінь HD
+https://langate.tv/promin/live_720/index.m3u8
 #EXTINF:-1 tvg-id="no_epg_cinema" tvg-logo="https://files.catbox.moe/z44big.png",НЕВИГАДАНІ ІСТОРІЇ HD
 http://194.213.121.1:4321/udp/228.0.2.150:1234
 #EXTINF:-1 tvg-id="apostrof" tvg-logo="https://abc.doas.top/picons/apostrof.png",Апостроф HD
@@ -185,3 +195,8 @@ http://194.213.121.1:4321/udp/228.0.2.205:1234
 http://194.213.121.1:4321/udp/228.0.2.207:1234
 #EXTINF:-1 tvg-id="no_epg" tvg-logo="https://files.catbox.moe/ff23jz.png",Horse TV HD
 http://194.213.121.1:4321/udp/228.0.5.77:1234
+#EXTINF:-1 tvg-id="zoosvit" tvg-logo="https://abc.doas.top/picons/zoosvit.png",ЗооСвіт HD
+https://cdn15.live-tv.cloud/ua_infinitas_tv/zoosweet_c/playlist.m3u8
+#EXTINF:-1 tvg-id="ewtn-ua" tvg-logo="https://abc.doas.top/picons/ewtn-ua.png",EWTN HD
+https://cdn3.wowza.com/1/WjduMm1tYnlwNXQx/M01NV3Uz/hls/live/playlist.m3u8
+
