@@ -91,7 +91,7 @@ http://194.213.121.1:4321/udp/228.0.0.19:1234
 http://194.213.121.1:4321/udp/228.0.0.42:1234
 #EXTINF:-1 tvg-id="espreso-tv" tvg-logo="https://abc.doas.top/picons/espreso-tv.png",Еспресо HD
 https://dash3.antik.sk/live/test_espresso/playlist.m3u8
-#EXTINF:-1 tvg-id="fashion-tv" tvg-logo="https://abc.doas.top/picons/fashion-tv.png",Fashion HD
+#EXTINF:-1 tvg-id="fashion-tv" tvg-logo="https://abc.doas.top/picons/fashion-tv.png",Fashion TV HD
 https://cdn15.live-tv.cloud/ua_infinitas_tv/fashion-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="divisport" tvg-logo="https://abc.doas.top/picons/divisport.png",DIVISPORT HD
 http://194.213.121.1:4321/udp/228.0.0.63:1234
