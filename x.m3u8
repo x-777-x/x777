@@ -61,6 +61,10 @@ http://194.213.121.1:4321/udp/228.0.2.214:1234
 https://cdn15.live-tv.cloud/ua_infinitas_tv/nashemus-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="no_epg_music" tvg-logo="https://i.imgur.com/PAw36qJ.png",Happy Radio HD
 https://tv.mediacp.eu:8081/happyradio/index.m3u8
+#EXTINF:-1 tvg-id="no_epg_music" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00559.png",UA Music HD
+https://iptv.prosto.tv/id559/video.m3u8?secret=oi2z1vuf&21yo=0
+#EXTINF:-1 tvg-id="no_epg_music" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00272.png",EU Music HD
+https://iptv.prosto.tv/id272/video.m3u8?secret=oi2z1vuf&21yo=0
 #EXTINF:-1 tvg-id="kyiv-ua" tvg-logo="https://abc.doas.top/picons/kyiv-ua.png",Київ 24 HD
 http://194.213.121.1:4321/udp/228.0.0.15:1234
 #EXTINF:-1 tvg-id="no_epg_mult" tvg-logo="https://infinitas.live-tv.cloud/db2/images/06b3811e0335870673fc.png",Агугугу HD
@@ -123,6 +127,8 @@ http://194.213.121.1:4321/udp/228.0.2.45:1234
 http://194.213.121.1:4321/udp/228.0.0.141:1234
 #EXTINF:-1 tvg-id="suspilne-sport-ua" tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D1%83%D1%81%D0%BF%D1%96%D0%BB%D1%8C%D0%BD%D0%B5%20%D0%A1%D0%BF%D0%BE%D1%80%D1%82%20HD.png",Суспільне Спорт HD
 http://194.213.121.1:4321/udp/228.0.4.126:1234
+#EXTINF:-1 tvg-id="ua-kropyvnycky" tvg-logo="https://abc.doas.top/picons/ua-kropyvnycky.png",Суспільне Кропивницький HD
+https://iptv.prosto.tv/id353/video.m3u8?secret=oi2z1vuf&21yo=0
 #EXTINF:-1 tvg-id="cine-plus" tvg-logo="https://abc.doas.top/picons/cine-plus.png",Cine+ HD
 http://194.213.121.1:4321/udp/228.0.0.180:1234
 #EXTINF:-1 tvg-id="cine-plus-ledend" tvg-logo="https://abc.doas.top/picons/cine-plus-ledend.png",Cine+ Legend SD
@@ -145,8 +151,12 @@ http://194.213.121.1:4321/udp/228.0.0.174:1234
 https://stream.ntktv.ua/s/ntk/ntk.m3u8
 #EXTINF:-1 tvg-id="trofey" tvg-logo="https://abc.doas.top/picons/trofey.png",Трофей SD
 http://194.213.121.1:4321/udp/228.0.0.201:1234
+#EXTINF:-1 tvg-id="simejny-melodramy-plus-ua" tvg-logo="https://abc.doas.top/picons/simejny-melodramy-plus-ua.png",Сімейні Мелодрами+ HD
+https://iptv.prosto.tv/id858/video.m3u8?secret=oi2z1vuf&21yo=0
 #EXTINF:-1 tvg-id="1auto" tvg-logo="https://abc.doas.top/picons/1auto.png",Перший Автомобільний HD
 http://194.213.121.1:4321/udp/228.0.0.217:1234
+#EXTINF:-1 tvg-id="xronika-plus-ua" tvg-logo="https://abc.doas.top/picons/xronika-plus-ua.png",Хроніка+ HD
+https://iptv.prosto.tv/id943/video.m3u8?secret=oi2z1vuf&21yo=0
 #EXTINF:-1 tvg-id="docubox-hd" tvg-logo="https://abc.doas.top/picons/docubox-hd.png",DocuBox HD
 http://194.213.121.1:4321/udp/228.0.0.226:1234
 #EXTINF:-1 tvg-id="fightbox-hd" tvg-logo="https://abc.doas.top/picons/fightbox-hd.png",FightBox HD
@@ -187,16 +197,26 @@ https://langate.tv/promin/live_720/index.m3u8
 http://194.213.121.1:4321/udp/228.0.2.150:1234
 #EXTINF:-1 tvg-id="apostrof" tvg-logo="https://abc.doas.top/picons/apostrof.png",Апостроф HD
 http://194.213.121.1:4321/udp/228.0.2.165:1234
-#EXTINF:-1 tvg-id="kus-kus" tvg-logo="https://abc.doas.top/picons/kus-kus.png",Кус-кус HD
+#EXTINF:-1 tvg-id="kus-kus" tvg-logo="https://abc.doas.top/picons/kus-kus.png",Кус-Кус HD
 http://194.213.121.1:4321/udp/228.0.2.169:1234
 #EXTINF:-1 tvg-id="one-planet" tvg-logo="https://abc.doas.top/picons/one-planet.png",OnePlanet HD
 http://194.213.121.1:4321/udp/228.0.2.205:1234
 #EXTINF:-1 tvg-id="continent-e" tvg-logo="https://abc.doas.top/picons/continent-e.png",Continent E HD
 http://194.213.121.1:4321/udp/228.0.2.207:1234
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://files.catbox.moe/ff23jz.png",Horse TV HD
-http://194.213.121.1:4321/udp/228.0.5.77:1234
 #EXTINF:-1 tvg-id="zoosvit" tvg-logo="https://abc.doas.top/picons/zoosvit.png",ЗооСвіт HD
 https://cdn15.live-tv.cloud/ua_infinitas_tv/zoosweet_c/playlist.m3u8
 #EXTINF:-1 tvg-id="ewtn-ua" tvg-logo="https://abc.doas.top/picons/ewtn-ua.png",EWTN HD
 https://cdn3.wowza.com/1/WjduMm1tYnlwNXQx/M01NV3Uz/hls/live/playlist.m3u8
+#EXTINF:-1 tvg-id="svit-plus-ua" tvg-logo="https://abc.doas.top/picons/svit-plus-ua.png",Світ+ HD
+https://iptv.prosto.tv/id962/video.m3u8?secret=oi2z1vuf&21yo=0
+#EXTINF:-1 tvg-id="gumor-plus-ua" tvg-logo="https://abc.doas.top/picons/gumor-plus-ua.png",Гумор+ HD
+https://iptv.prosto.tv/id857/video.m3u8?secret=oi2z1vuf&21yo=0
+#EXTINF:-1 tvg-id="natali" tvg-logo="https://abc.doas.top/picons/natali.png",Наталі SD
+https://iptv.prosto.tv/id148/video.m3u8?secret=oi2z1vuf&21yo=0
+#EXTINF:-1 tvg-id="flixsnip" tvg-logo="https://abc.doas.top/picons/flixsnip.png",FlixSnip HD
+https://iptv.prosto.tv/id284/video.m3u8?secret=oi2z1vuf&21yo=0
+#EXTINF:-1 tvg-id="povnyi-mult-ua" tvg-logo="https://abc.doas.top/picons/povnyi-mult-ua.png",Повний Мульт HD
+https://iptv.prosto.tv/id517/video.m3u8?secret=oi2z1vuf&21yo=0
+
+
 
