@@ -211,7 +211,7 @@ https://cdn15.live-tv.cloud/ua_infinitas_tv/zoosweet_c/playlist.m3u8
 https://cdn3.wowza.com/1/WjduMm1tYnlwNXQx/M01NV3Uz/hls/live/playlist.m3u8
 #EXTINF:-1 tvg-id="svit-plus-ua" tvg-logo="https://abc.doas.top/picons/svit-plus-ua.png",Світ+ HD
 https://iptv.prosto.tv/id962/video.m3u8?secret=oi2z1vuf&21yo=0
-#EXTINF:-1 tvg-id="gumor-plus-ua" tvg-logo="https://abc.doas.top/picons/gumor-plus-ua.png",Гумор+ HD
+#EXTINF:-1 tvg-id="no_epg_cinema" tvg-logo="https://abc.doas.top/picons/gumor-plus-ua.png",Гумор+ HD
 https://iptv.prosto.tv/id857/video.m3u8?secret=oi2z1vuf&21yo=0
 #EXTINF:-1 tvg-id="natali" tvg-logo="https://abc.doas.top/picons/natali.png",Наталі SD
 https://iptv.prosto.tv/id148/video.m3u8?secret=oi2z1vuf&21yo=0
